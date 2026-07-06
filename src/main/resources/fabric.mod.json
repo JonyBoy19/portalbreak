@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "portalbreak",
+	"version": "${version}",
+	"name": "portalbreak",
+	"description": "A mod adding a method of removing end portal eyes and frames in survival",
+	"authors": [
+		"Jman9734"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/portalbreak/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.jman.portalbreak.Portalbreak"
+		],
+		"client": [
+			"com.jman.portalbreak.client.PortalbreakClient"
+		]
+	},
+	"mixins": [
+		"portalbreak.mixins.json",
+		{
+			"config": "portalbreak.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
