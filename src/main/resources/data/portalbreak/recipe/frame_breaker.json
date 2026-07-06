@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ono",
+    "rer",
+    "oNo"
+  ],
+  "key": {
+    "o": "minecraft:obsidian",
+    "n": "minecraft:netherite_ingot",
+    "r": "minecraft:redstone",
+    "e": "minecraft:ender_eye",
+    "N": "minecraft:nether_star"
+  },
+  "result": "portalbreak:frame_breaker"
+}
