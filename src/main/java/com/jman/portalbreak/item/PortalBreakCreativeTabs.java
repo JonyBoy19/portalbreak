@@ -20,6 +20,7 @@ public class PortalBreakCreativeTabs {
             .displayItems((params, output) -> {
                 // Non-Material Items
                 output.accept(ModItems.EYE_REMOVER);
+                output.accept(ModItems.CORRUPTED_EYE);
                 output.accept(ModItems.FRAME_BREAKER);
             })
             .build();

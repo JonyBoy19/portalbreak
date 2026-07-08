@@ -24,6 +24,8 @@ public class ModItems{
         return item;
     }
 
+    public static final CorruptedEye CORRUPTED_EYE = register("corrupted_eye", CorruptedEye::new, new Item.Properties());
+
     public static final EyeRemover EYE_REMOVER = register("eye_remover", EyeRemover::new, new Item.Properties().durability(12));
     public static final FrameBreaker FRAME_BREAKER = register("frame_breaker", FrameBreaker::new, new Item.Properties().durability(4));
 

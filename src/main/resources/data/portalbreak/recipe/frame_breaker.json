@@ -3,13 +3,13 @@
   "category": "equipment",
   "pattern": [
     "ono",
-    "rer",
+    "epe",
     "oNo"
   ],
   "key": {
     "o": "minecraft:obsidian",
     "n": "minecraft:netherite_ingot",
-    "r": "minecraft:redstone",
+    "p": "minecraft:iron_pickaxe",
     "e": "minecraft:ender_eye",
     "N": "minecraft:nether_star"
   },

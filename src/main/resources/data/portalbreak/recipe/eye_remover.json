@@ -3,15 +3,14 @@
   "category": "equipment",
   "pattern": [
     "oro",
-    "EpE",
+    "E E",
     "oeo"
   ],
   "key": {
     "o": "minecraft:obsidian",
     "r": "minecraft:redstone_block",
     "e": "minecraft:ender_eye",
-    "E": "minecraft:end_stone",
-    "p": "minecraft:iron_pickaxe"
+    "E": "minecraft:end_stone"
   },
   "result": "portalbreak:eye_remover"
 }

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "nnn",
+    "rer",
+    "bbb"
+  ],
+  "key": {
+    "n": "minecraft:nether_wart",
+    "r": "minecraft:redstone_block",
+    "e": "minecraft:ender_eye",
+    "b": "minecraft:blaze_powder"
+  },
+  "result": "portalbreak:corrupted_eye"
+}

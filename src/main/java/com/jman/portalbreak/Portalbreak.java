@@ -30,6 +30,7 @@ public class Portalbreak implements ModInitializer {
 		Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, PORTAL_BREAK_TAB_KEY, PORTAL_BREAK_TAB);
 
 		ModItems.initialize();
+
 		LOGGER.info("Hello Fabric world!");
 	}
 

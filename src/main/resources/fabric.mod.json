@@ -3,7 +3,7 @@
 	"id": "portalbreak",
 	"version": "${version}",
 	"name": "portalbreak",
-	"description": "A mod adding a method of removing end portal eyes and frames in survival",
+	"description": "A mod adding a method of blocking, breaking, and removing eyes of end portal frames",
 	"authors": [
 		"Jman9734"
 	],

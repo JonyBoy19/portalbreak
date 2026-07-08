@@ -1,0 +1,49 @@
+{
+  "variants": {
+    "eye=false,corrupted=false,facing=east": {
+      "model": "minecraft:block/end_portal_frame",
+      "y": 270
+    },
+    "eye=false,corrupted=false,facing=north": {
+      "model": "minecraft:block/end_portal_frame",
+      "y": 180
+    },
+    "eye=false,corrupted=false,facing=south": {
+      "model": "minecraft:block/end_portal_frame"
+    },
+    "eye=false,corrupted=false,facing=west": {
+      "model": "minecraft:block/end_portal_frame",
+      "y": 90
+    },
+    "eye=false,corrupted=true,facing=east": {
+      "model": "portalbreak:block/end_portal_frame_corrupted",
+      "y": 270
+    },
+    "eye=false,corrupted=true,facing=north": {
+      "model": "portalbreak:block/end_portal_frame_corrupted",
+      "y": 180
+    },
+    "eye=false,corrupted=true,facing=south": {
+      "model": "portalbreak:block/end_portal_frame_corrupted"
+    },
+    "eye=false,corrupted=true,facing=west": {
+      "model": "portalbreak:block/end_portal_frame_corrupted",
+      "y": 90
+    },
+    "eye=true,corrupted=false,facing=east": {
+      "model": "minecraft:block/end_portal_frame_filled",
+      "y": 270
+    },
+    "eye=true,corrupted=false,facing=north": {
+      "model": "minecraft:block/end_portal_frame_filled",
+      "y": 180
+    },
+    "eye=true,corrupted=false,facing=south": {
+      "model": "minecraft:block/end_portal_frame_filled"
+    },
+    "eye=true,corrupted=false,facing=west": {
+      "model": "minecraft:block/end_portal_frame_filled",
+      "y": 90
+    }
+  }
+}
